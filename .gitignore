@@ -46,3 +46,12 @@ Thumbs.db
 # Large files - use CDN or external hosting
 public/fonts/
 public/images/
+
+# Build outputs and cache
+.next/
+out/
+build/
+dist/
+
+# Dependencies
+node_modules/
